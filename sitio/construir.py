@@ -76,7 +76,7 @@ PIE = """<footer class="pie">
   <div class="wrap">
     <span>Paisajismo sustentable y riego eficiente con criterio agronómico.</span>
     <nav aria-label="Pie"><a href="paisajismo.html">Paisajismo</a><a href="riego.html">Riego eficiente</a><a href="costa.html">Costa</a><a href="galeria.html">Proyectos</a><a href="valores.html">Valores</a><a href="nosotros.html">Nosotros</a></nav>
-    <div class="base"><span>© 2026 Paisagroup</span><span>Las imágenes marcadas como referenciales no corresponden a obras de Paisagroup</span></div>
+    <div class="base"><span>© 2026 Paisagroup</span><span>Fotos: obras de Paisagroup</span></div>
   </div>
 </footer>"""
 
@@ -103,7 +103,7 @@ def armar(ruta):
 <meta name="description" content="{descripcion}">
 <meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{descripcion}">
-<meta property="og:image" content="img/jardin.jpg">
+<meta property="og:image" content="img/obras/prado-terraza-640.jpg">
 <link rel="icon" href="img/logo_blanco.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
