@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galería Paisagroup</title>
+<meta name="claude:search" content="Galería de proyectos de paisajismo y riego de Paisagroup, separada por país: Chile y Australia. Se filtra con botones y muestra fotos de jardines con su descripción. Es una página de portafolio o galería de obras.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F1EDE6,#0E1A14);--card:light-dark(#FFFFFF,#16261E);--ink:light-dark(#1E2A23,#EDE9E1);--soft:light-dark(#4E5751,#B9C2BB);--line:light-dark(#DCD4C5,#2C4035);--sand:#C9B183;--sandink:light-dark(#7A6440,#D8C397);--cream:#F1EDE6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}a{color:inherit}h1,h2,h3{margin:0;font-weight:300;line-height:1.1}p{margin:0}
+.band{padding-block:clamp(40px,5vw,72px);padding-inline:max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;background:var(--sand);color:#14231C;font-weight:600;text-decoration:none;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#14231C;color:var(--cream);padding:10px max(5vw,16px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header a{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:14px;min-height:44px}
+header img{width:40px}
+.top{background:#14231C;color:var(--cream)}
+.top h1{font-size:clamp(34px,5vw,54px);margin-bottom:14px}
+.top p{color:#D6DBD6;max-width:62ch;font-size:17px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tabs button{min-height:44px;padding:10px 20px;border:1px solid var(--sand);background:transparent;color:var(--cream);font:600 15px Montserrat,Arial,sans-serif;cursor:pointer;border-radius:2px}
+.tabs button[aria-pressed=true]{background:var(--sand);color:#14231C}
+.tabs button:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+</style>
+<header><div class="wrap"><a href="index.html"><img src="img/logo_blanco.png" alt="">Volver al inicio</a><a class="btn" href="https://wa.me/56974707416">Envía fotos de tu jardín por WhatsApp</a></div></header>
+<section class="top band">
+  <div class="wrap">
+    <h1>Galería de proyectos</h1>
+    <p>Jardines diseñados y construidos por Paisagroup en Chile y en Australia.</p>
+    <div class="tabs" role="group" aria-label="Filtrar por país">
+      <button id="f-all" data-f="all" aria-pressed="true">Todos</button>
+      <button id="f-cl" data-f="cl" aria-pressed="false">Chile</button>
+      <button id="f-au" data-f="au" aria-pressed="false">Australia</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.country{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px}
+.country h2{font-size:clamp(26px,3.5vw,38px)}.country span{color:var(--soft);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.grid figure{margin:0;background:var(--card);border:1px solid var(--line)}
+.grid img,.slot{width:100%;aspect-ratio:4/3;object-fit:cover}
+.slot{display:grid;place-items:center;background:light-dark(#E6E0D3,#1C3027);color:var(--sandink);font-size:14px;text-align:center;padding:12px}
+.grid figcaption{padding:12px 14px 14px}.grid b{display:block;font-weight:600}.grid small{color:var(--soft);font-size:14px}
+@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+</style>
+<section id="chile" class="band" data-c="cl">
+  <div class="wrap">
+    <div class="country"><h2>Chile</h2><span>Santiago, la costa y regiones</span></div>
+    <div class="grid">
+      <figure><img src="img/terrazas.jpg" alt="Imagen referencial: terrazas con lavandas y gramíneas"><figcaption><b>Terrazas con lavandas y gramíneas</b><small>Imagen referencial, no corresponde a una obra de Paisagroup</small></figcaption></figure>
+      <figure><img src="img/fuente.jpg" alt="Jardín con pileta y prado"><figcaption><b>Jardín con pileta</b><small>Prado y arbustos alrededor de una pileta</small></figcaption></figure>
+      <figure><img src="img/pastos.jpg" alt="Imagen referencial: gramíneas ornamentales y lavandas"><figcaption><b>Gramíneas y lavandas</b><small>Imagen referencial, no corresponde a una obra de Paisagroup</small></figcaption></figure>
+      <figure><img src="img/sendero.jpg" alt="Sendero de piedra entre helechos"><figcaption><b>Sendero de piedra</b><small>Paso de piedras entre helechos y sombra</small></figcaption></figure>
+      <figure><img src="img/jardin.jpg" alt="Jardín con arbustos y vista a la cordillera"><figcaption><b>Jardín con vista</b><small>Arbustos y flores en terraza abierta</small></figcaption></figure>
+      <figure><img src="img/terraza_madera.jpg" alt="Terraza de madera con piso de losetas"><figcaption><b>Terraza y losetas</b><small>Espacio de estar integrado al jardín</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="australia" class="band" data-c="au" style="padding-top:0">
+  <div class="wrap">
+    <div class="country"><h2>Australia</h2><span>Proyectos en Australia</span></div>
+    <div class="grid">
+      <figure><div class="slot">Foto de proyecto en Australia</div><figcaption><b>Nombre del proyecto</b><small>Ciudad · tipo de trabajo</small></figcaption></figure>
+      <figure><div class="slot">Foto de proyecto en Australia</div><figcaption><b>Nombre del proyecto</b><small>Ciudad · tipo de trabajo</small></figcaption></figure>
+      <figure><div class="slot">Foto de proyecto en Australia</div><figcaption><b>Nombre del proyecto</b><small>Ciudad · tipo de trabajo</small></figcaption></figure>
+    </div>
+    <p style="margin-top:14px;font-size:13px;color:var(--soft)">Espacios por completar con fotos reales de los proyectos en Australia.</p>
+  </div>
+</section>
+
+<section class="band" style="background:#14231C;color:var(--cream)">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+    <div><h2 style="font-size:clamp(26px,3.5vw,38px);margin-bottom:8px">¿Quieres un jardín así?</h2><p style="color:#D6DBD6">Envíanos fotos de tu jardín y te respondemos con un informe y una cotización preliminar.</p></div>
+    <a class="btn" href="https://wa.me/56974707416">Envía fotos de tu jardín por WhatsApp</a>
+  </div>
+</section>
+
+<script>
+{
+const bs=[...document.querySelectorAll('.tabs button')];
+const set=f=>{bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));document.querySelectorAll('[data-c]').forEach(s=>{s.hidden=!(f==='all'||s.dataset.c===f);s.style.paddingTop=(f==='au'&&s.dataset.c==='au')?'':s.dataset.c==='au'?'0':''})};
+bs.forEach(b=>b.addEventListener('click',()=>{set(b.dataset.f);try{history.replaceState(null,'','#'+(b.dataset.f==='cl'?'chile':b.dataset.f==='au'?'australia':''))}catch(e){}}));
+const h=location.hash;if(h==='#chile')set('cl');else if(h==='#australia')set('au');
+}
+</script>
+</body>
+</html>

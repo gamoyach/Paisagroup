@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paisagroup</title>
+<meta name="claude:search" content="Sitio web de Paisagroup, empresa de paisajismo sustentable y riego eficiente. Presenta servicios, proyectos, ahorro de agua, jardines de costa, el proceso, valores en UF, preguntas frecuentes y un formulario que arma un mensaje de WhatsApp. Diseño verde bosque y crema con fotos de jardines reales; es una landing page o página de empresa.">
+<meta name="description" content="Paisajismo sustentable y riego eficiente con criterio agronómico. Jardines frondosos con 40–50% menos agua en Santiago, la costa y regiones. Envía fotos de tu jardín por WhatsApp.">
+<meta property="og:title" content="Paisagroup · Jardín listo para el verano">
+<meta property="og:description" content="Paisajismo sustentable y riego eficiente con criterio agronómico.">
+<meta property="og:image" content="img/jardin.jpg">
+<link rel="icon" href="img/logo_blanco.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F1EDE6,#0E1A14);--card:light-dark(#FFFFFF,#16261E);--ink:light-dark(#1E2A23,#EDE9E1);--soft:light-dark(#4E5751,#B9C2BB);--line:light-dark(#DCD4C5,#2C4035);--sand:#C9B183;--sandink:light-dark(#7A6440,#D8C397);--cream:#F1EDE6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}a{color:inherit}p{margin:0}
+h1,h2,h3{margin:0;line-height:1.1}h3{font-weight:600}
+h2{font-size:clamp(30px,4vw,46px);font-weight:300;letter-spacing:.01em;margin-bottom:14px}
+.band{padding-block:clamp(52px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{font-size:17px;color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;background:var(--sand);color:#14231C;font-weight:600;text-decoration:none;border-radius:999px;border:0;font-family:inherit;font-size:16px;cursor:pointer;transition:background .2s}
+.btn:hover{background:#D8C397}.btn.ghost{background:transparent;color:inherit;border:1px solid currentColor}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.mark{background:#FFF1C9;color:#6B4A00;border-radius:3px;padding:0 4px;font-weight:600}
+.ic{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:rgba(20,35,28,.97);color:var(--cream);padding:8px max(5vw,16px);border-bottom:1px solid #2F4237}
+header .wrap{display:flex;align-items:center;gap:20px;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;letter-spacing:.18em;font-size:15px}
+.logo img{width:46px;flex:none}
+header nav{display:flex;gap:24px;font-size:14px}
+header nav a{text-decoration:none;color:#D9DED9;padding-block:12px;white-space:nowrap}
+header nav a:hover{color:#fff}
+header .btn{min-height:44px;padding:10px 18px;font-size:14px}
+@media(max-width:560px){header .btn.hdr{font-size:13px;padding:8px 12px;text-align:center;line-height:1.2}}
+@media(max-width:1240px){header nav{display:none}}
+@media(max-width:480px){header .logo{font-size:0;gap:0}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><img src="img/logo_blanco.png" alt="">PAISAGROUP</a>
+    <nav aria-label="Secciones">
+      <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#riego">Riego eficiente</a><a href="#costa">Costa</a><a href="#proceso">Cómo trabajamos</a><a href="#nosotros">Nosotros</a><a href="#valores">Valores</a>
+    </nav>
+    <a class="btn hdr" href="https://wa.me/56974707416">Envía fotos de tu jardín por WhatsApp</a>
+  </div>
+</header>
+
+<style>
+#proyectos{background:#14231C;color:var(--cream);padding:18px max(2vw,12px) 26px}
+.car{max-width:1440px;margin:0 auto;display:flex;flex-direction:column}
+.car-head{order:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:16px;padding-inline:max(3vw,4px)}
+.dots{order:3}
+.car-head h2{font-size:clamp(24px,3vw,32px);margin:0}
+.car-head p{color:#C9CFCA;font-size:15px}
+.car-nav{display:flex;align-items:center;gap:10px}
+.car-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--sand);background:transparent;color:var(--cream);font-size:20px;cursor:pointer}
+.car-nav button:hover{background:var(--sand);color:#14231C}
+.car-nav a{color:var(--sand);font-weight:600;font-size:15px;text-decoration:none;padding:10px 4px}
+.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:none}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 clamp(280px,40%,580px);scroll-snap-align:start;margin:0;position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#1C3027}
+.track img{width:100%;height:100%;object-fit:cover}
+.track figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 18px 14px;font-weight:500;background:linear-gradient(rgba(20,35,28,0),rgba(20,35,28,.9));font-size:14px}
+.track .more{flex:0 0 clamp(280px,40%,580px);scroll-snap-align:start;aspect-ratio:4/3;border-radius:6px;background:#C9B183;color:#14231C;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:26px;text-decoration:none}
+.track .more b{font-size:24px;font-weight:300;line-height:1.15}.track .more span{font-weight:600}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#5C6E63}.dots i.on{background:var(--sand)}
+@media(max-width:600px){.track figure,.track .more{flex-basis:86%}}
+</style>
+<section id="proyectos" aria-label="Proyectos">
+  <div class="car">
+    <div class="car-head">
+      <div><h2>Nuestros proyectos</h2><p>Obras de Paisagroup e imágenes de referencia</p></div>
+      <div class="car-nav"><button id="prev" type="button" aria-label="Foto anterior">‹</button><button id="next" type="button" aria-label="Foto siguiente">›</button><a href="galeria.html">Galería Chile y Australia →</a></div>
+    </div>
+    <div class="track" id="track" tabindex="0" aria-label="Carrusel de proyectos">
+      <figure><img src="img/fuente.jpg" alt="Jardín con pileta y prado"><figcaption>Jardín con pileta y prado</figcaption></figure>
+      <figure><img src="img/sendero.jpg" alt="Sendero de piedra entre helechos"><figcaption>Sendero de piedra</figcaption></figure>
+      <figure><img src="img/jardin.jpg" alt="Jardín con arbustos y vista a la cordillera"><figcaption>Jardín con vista</figcaption></figure>
+      <figure><img src="img/terraza_madera.jpg" alt="Terraza de madera con piso de losetas"><figcaption>Terraza y losetas</figcaption></figure>
+      <figure><img src="img/terrazas.jpg" alt="Imagen referencial: terrazas con lavandas y gramíneas"><figcaption>Terrazas con lavandas y gramíneas · Imagen referencial</figcaption></figure>
+      <figure><img src="img/pastos.jpg" alt="Imagen referencial: gramíneas ornamentales con iluminación"><figcaption>Gramíneas e iluminación · Imagen referencial</figcaption></figure>
+      <a class="more" href="galeria.html"><b>Proyectos en Chile y Australia</b><span>Ver galería completa →</span></a>
+    </div>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+  </div>
+</section>
+
+<style>
+#inicio{background:#14231C;color:var(--cream)}
+#inicio .grid{max-width:1180px;margin:0 auto}
+#inicio .txt{padding:clamp(36px,5vw,72px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px 56px;align-items:end;border-top:1px solid #2F4237}
+#inicio .txt>*{grid-column:1}#inicio .stats,#inicio .note{grid-column:2}#inicio .stats{grid-row:3/5;align-self:end}
+@media(max-width:860px){#inicio .txt{grid-template-columns:1fr}#inicio .txt>*,#inicio .stats,#inicio .note{grid-column:1;grid-row:auto}}
+.kicker{color:var(--sand);font-weight:500;font-size:15px}
+#inicio h1{font-size:clamp(40px,5.6vw,64px);font-weight:300;letter-spacing:.02em;line-height:1.04}
+#inicio .lead{color:#D6DBD6;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+#inicio .ph{position:relative;min-height:440px}
+#inicio .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.stats div{border-top:1px solid var(--sand);padding-top:12px}
+.stats b{display:block;font-size:clamp(26px,3vw,36px);font-weight:300;white-space:nowrap}
+.stats small{font-size:14px;color:#C9CFCA}
+.note{font-size:13px;color:#AEB7B0}
+@media(max-width:480px){.stats{gap:12px}.stats b{font-size:22px;white-space:normal}.stats small{font-size:13px}}
+@media(max-width:860px){#inicio .grid{grid-template-columns:1fr;min-height:0}#inicio .ph{min-height:300px;order:-1}#inicio .txt{max-width:none;margin:0}}
+</style>
+<section id="inicio">
+  <div class="grid">
+    <div class="txt">
+      <p class="kicker">Paisajismo y riego con criterio agronómico</p>
+      <h1>Jardín listo para el verano</h1>
+      <p class="lead">Diseñamos, ejecutamos y mantenemos jardines sustentables que se ven frondosos y consumen menos agua, en Santiago y en la costa.</p>
+      <div class="cta"><a class="btn" href="https://wa.me/56974707416">Envía fotos de tu jardín por WhatsApp</a></div>
+      <div class="stats">
+        <div><b>+30</b><small>clientes que ya confiaron en nosotros</small></div>
+        <div><b>40–50%*</b><small>menos agua con riego eficiente</small></div>
+        <div><b>3 meses</b><small>de mantención incluida</small></div>
+      </div>
+      <p class="note">*Estimado según nuestra experiencia en terreno, comparado con un riego tradicional. Varía según cada jardín.</p>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.trust{background:#1C3027;color:#E4E0D8;padding:18px max(5vw,16px)}
+.trust ul{list-style:none;margin:0 auto;padding:0;max-width:1180px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.trust li{display:flex;gap:12px;align-items:center;font-size:14px;line-height:1.35}
+.trust .ic{color:var(--sand);width:26px;height:26px}
+@media(max-width:860px){.trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="trust"><ul id="trust"></ul></div>
+
+<style>
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.svc{background:var(--card);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;gap:10px;border-radius:6px;transition:transform .2s,box-shadow .2s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(20,35,28,.12)}
+.svc .ic{color:var(--sandink);width:36px;height:36px}
+.svc h3{font-size:18px}
+.svc p{color:var(--soft);font-size:15px}
+.svc a{margin-top:auto;color:var(--sandink);font-weight:600;font-size:14px;text-decoration:none;padding-top:10px}
+.svc.hi{background:#14231C;color:var(--cream);border-color:#14231C}.svc.hi p{color:#C9CFCA}.svc.hi .ic,.svc.hi a{color:var(--sand)}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+</style>
+<section id="servicios" class="band">
+  <div class="wrap">
+    <h2>Lo que hacemos</h2>
+    <p class="lead">Desde las primeras fotos de tu jardín hasta la obra terminada y mantenida. Puedes contratar un servicio específico o el proyecto completo.</p>
+    <div class="grid4" id="svcs"></div>
+  </div>
+</section>
+
+
+<style>
+#riego{background:#14231C;color:var(--cream)}
+#riego .lead{color:#D6DBD6}
+#riego .cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;margin-top:12px}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px;margin-top:26px}
+.feat>div{display:flex;gap:14px}.feat .ic{color:var(--sand)}
+.feat h3{font-size:16px;margin-bottom:4px}.feat p{font-size:14px;color:#C9CFCA}
+.cmp{background:#1C3027;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:16px;border-radius:6px}
+.cmp h3{font-size:18px;font-weight:500}
+.bar{display:grid;gap:6px}.bar span{font-size:14px;color:#D6DBD6}
+.bar i{display:block;height:28px;background:#5C6E63;border-radius:3px}.bar.e i{background:var(--sand)}
+.big{font-size:clamp(46px,6vw,66px);font-weight:300;color:var(--sand);line-height:1}
+.rows{display:grid;gap:10px;font-size:14px;border-top:1px solid #2F4237;padding-top:14px}
+.rows div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px}
+.rows s{text-decoration:none;color:#9FAAA2;display:block}
+@media(max-width:860px){#riego .cols{grid-template-columns:1fr}.feat{grid-template-columns:1fr}}
+</style>
+<section id="riego" class="band">
+  <div class="wrap">
+    <h2>Más jardín con menos agua</h2>
+    <p class="lead">Instalamos riego eficiente por zonas, combinando goteo y aspersores de bajo consumo. Sirve para jardines nuevos, para modernizar riegos antiguos o manuales y para reemplazar sistemas dañados por las lluvias.</p>
+    <div class="cols">
+      <div class="feat" id="feat"></div>
+      <div class="cmp">
+        <h3>Consumo de agua del mismo jardín</h3>
+        <div class="bar"><span>Riego tradicional</span><i style="width:100%"></i></div>
+        <div class="bar e"><span>Riego eficiente Paisagroup</span><i style="width:55%"></i></div>
+        <div><div class="big">40–50%*</div><p style="color:#D6DBD6;font-size:15px">menos consumo de agua, sin perder la eficiencia del equipo de riego.</p></div>
+        <div class="rows">
+          <div><b>Dónde cae</b><span>En la raíz de cada planta<s>Antes: sobre todo el jardín, veredas y muros</s></span></div>
+          <div><b>Horario</b><span>Programado por temporada y clima<s>Antes: manual o fijo todo el año</s></span></div>
+          <div><b>Pérdidas</b><span>Mínimas: riego localizado y lento<s>Antes: evaporación, viento y escurrimiento</s></span></div>
+        </div>
+        <p class="note">*Estimado según nuestra experiencia en terreno. Varía según cada jardín.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.two .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.tip{background:var(--card);border:1px solid var(--line);padding:20px;margin-top:22px;border-radius:6px}
+.tip h3{font-size:17px;margin-bottom:6px}.tip p{color:var(--soft);font-size:15px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin-top:22px}
+.list h3{font-size:16px;margin-bottom:4px}.list p{color:var(--soft);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{border:1px solid var(--line);padding:7px 14px;font-size:14px;background:var(--card);border-radius:999px}
+@media(max-width:860px){.two{grid-template-columns:1fr}.list{grid-template-columns:1fr}}
+</style>
+<section id="paisajismo" class="band">
+  <div class="wrap two">
+    <figure class="ph" style="margin:0"><img src="img/pastos.jpg" alt="Imagen referencial: lavandas y gramíneas ornamentales con iluminación de jardín"><figcaption style="font-size:13px;color:var(--soft);margin-top:8px">Imagen referencial</figcaption></figure>
+    <div>
+      <h2>Jardines que perduran</h2>
+      <p class="lead">Un jardín pensado para el clima de hoy: que resista lluvias intensas, aguante el calor y se mantenga bonito con menos riego y menos mantención.</p>
+      <div class="tip"><h3>La planta correcta, del tamaño correcto</h3><p>Una planta muy grande puede no adaptarse al nuevo sustrato y terminar reemplazándose. Elegimos plantas jóvenes y sanas que arraigan bien: al año, tu jardín se ve frondoso.</p></div>
+      <div class="list" id="list"></div>
+      <div class="chips" aria-label="También construimos"><span>Quinchos</span><span>Pérgolas</span><span>Muros y terrazas</span><span>Drenajes</span><span>Iluminación</span><span>Recuperación tras lluvias</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#costa{background:#C9B183;color:#14231C}
+#costa .lead{color:#2B342E}
+#costa .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+#costa .c{background:#F1EDE6;padding:22px;display:flex;flex-direction:column;gap:8px;border-radius:6px}
+#costa .c .ic{color:#7A6440;width:32px;height:32px}
+#costa .c h3{font-size:17px}#costa .c p{font-size:15px;color:#3A433D}
+#costa .foot{margin-top:20px;font-size:15px;background:#14231C;color:var(--cream);padding:18px 22px;border-radius:6px}
+@media(max-width:1000px){#costa .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#costa .cols{grid-template-columns:1fr}}
+</style>
+<section id="costa" class="band">
+  <div class="wrap">
+    <h2>Jardines de costa: Pichilemu y Puertecillo</h2>
+    <p class="lead">Una casa de playa necesita un jardín que se cuide solo cuando no estás. Lo diseñamos para el viento, la sal del ambiente y el agua escasa.</p>
+    <div class="cols" id="coast"></div>
+    <p class="foot">Antes de viajar, revisamos las fotos de tu terreno y te enviamos un informe con una cotización preliminar. Visita fuera de la RM: <b style="color:#C9B183">3 UF, traslado incluido.</b></p>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+.steps li{padding:22px 0;border-top:1px solid var(--line);display:flex;gap:16px}
+.steps .n{flex:none;width:46px;height:46px;border-radius:50%;background:var(--sand);color:#14231C;display:grid;place-items:center;font-weight:600}
+.steps li:last-child .n{background:#14231C;color:var(--sand)}
+.steps h3{font-size:16px;margin-bottom:4px}.steps p{font-size:14px;color:var(--soft)}
+.clear{margin-top:18px;font-size:15px;color:var(--soft);border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+</style>
+<section id="proceso" class="band">
+  <div class="wrap">
+    <h2>De tus fotos a tu jardín terminado</h2>
+    <p class="lead">Un proceso simple, con plazos y costos claros desde el primer día.</p>
+    <ol class="steps" id="steps"></ol>
+    <p class="clear"><b style="color:var(--ink)">Plazos claros.</b> Trabajamos al aire libre, así que el clima puede mover alguna fecha; si pasa, te avisamos antes. Con lluvia no trabajamos, para cuidar al equipo y tu jardín.</p>
+  </div>
+</section>
+
+<style>
+#nosotros{background:#14231C;color:var(--cream)}
+#nosotros .lead{color:#D6DBD6}
+.person{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#1C3027;display:grid;place-items:center;color:#C9B183;font-size:15px;text-align:center;padding:20px;border:1px dashed #5C6E63}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.role{color:var(--sand);font-size:16px;margin:-4px 0 18px}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 26px;margin-top:26px}
+.why>div{display:flex;gap:14px}.why .ic{color:var(--sand)}
+.why h3{font-size:16px;margin-bottom:4px}.why p{font-size:14px;color:#C9CFCA}
+@media(max-width:860px){.person{grid-template-columns:1fr}.portrait{max-width:360px}.why{grid-template-columns:1fr}}
+</style>
+<section id="nosotros" class="band">
+  <div class="wrap person">
+    <div class="portrait" data-picture-slot="">Foto de Javier Moya Chelén</div>
+    <div>
+      <h2>Javier Moya Chelén</h2>
+      <p class="role">Ingeniero Agrónomo · Pontificia Universidad Católica de Chile</p>
+      <p class="lead">Paisagroup nace de su experiencia en una empresa del rubro con más de 20 años de proyectos para inmobiliarias, municipalidades y casas particulares. Hoy visita, diseña y acompaña personalmente cada jardín.</p>
+      <div class="why" id="why"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#valores{background:var(--card)}
+.tw{overflow-x:auto;margin-top:26px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font-size:13px;font-weight:600;color:var(--soft);padding:10px 0;border-bottom:1px solid var(--sand)}
+td{padding:16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td small{display:block;color:var(--soft);font-size:14px}
+td:last-child,th:last-child{text-align:right;padding-left:16px}
+td:last-child{font-weight:600;color:var(--sandink);white-space:nowrap}
+.fine{margin-top:16px;font-size:13px;color:var(--soft);max-width:90ch}
+</style>
+<section id="valores" class="band">
+  <div class="wrap">
+    <h2>Valores</h2>
+    <p class="lead">La visita es el primer paso: con ella preparamos tu presupuesto final.</p>
+    <div class="tw"><table><thead><tr><th>Servicio</th><th>Valor</th></tr></thead><tbody id="vals"></tbody></table></div>
+    <p class="fine">La visita se descuenta del presupuesto si se contrata dentro de 30 días desde la cotización. La UF se cobra al valor del día de pago. Los valores «desde» son referenciales.</p>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;gap:10px;margin-top:26px;max-width:860px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:0 20px}
+.faq summary{cursor:pointer;font-weight:600;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--sandink);font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding-bottom:18px;color:var(--soft);font-size:15px}
+</style>
+<section id="faq" class="band">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<style>
+#contacto{background:#14231C;color:var(--cream)}
+#contacto .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px)}
+#contacto .lead{color:#D6DBD6}
+.ct{display:grid;gap:14px;font-size:16px;margin-top:26px}
+.ct div{display:flex;gap:12px;align-items:flex-start}.ct .ic{color:var(--sand);width:24px;height:24px;margin-top:2px}
+.ct a{text-decoration:none}.ct a:hover{text-decoration:underline}
+.go{background:#F1EDE6;color:#1E2A23;padding:clamp(22px,3vw,34px);border-radius:6px;display:flex;flex-direction:column;gap:14px;align-self:start}
+.go h3{font-size:22px;font-weight:500}.go p{color:#4E5751}
+@media(max-width:860px){#contacto .cols{grid-template-columns:1fr}}
+</style>
+<section id="contacto" class="band">
+  <div class="wrap cols">
+    <div>
+      <h2>Empieza hoy</h2>
+      <p class="lead">Envíanos fotos de tu jardín, con medidas aproximadas si las tienes. Te respondemos con un informe y una cotización preliminar, y agendamos la visita.</p>
+      <div class="ct">
+        <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg><a href="https://wa.me/56974707416">WhatsApp +56 9 7470 7416</a></div>
+        <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 6 9-6"/></svg><span>jmoya@paisagroup.cl</span></div>
+        <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lunes a viernes 9:00–18:00 · Sábado 9:30–15:00</span></div>
+        <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Región Metropolitana, Coquimbo, Valparaíso y O’Higgins (Pichilemu y Puertecillo)</span></div>
+      </div>
+    </div>
+    <div class="go">
+      <h3>Envía fotos de tu jardín por WhatsApp</h3>
+      <p>Con medidas aproximadas si las tienes. Te respondemos con un informe y una cotización preliminar, y agendamos la visita.</p>
+      <a class="btn" href="https://wa.me/56974707416">Envía fotos de tu jardín por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#0E1A14;color:#AEB7B0;padding:36px max(5vw,16px) 90px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:28px}
+footer b{color:var(--cream);display:block;margin-bottom:8px;font-weight:600}
+footer a{text-decoration:none;display:block;padding-block:3px}footer a:hover{color:#fff}
+footer .logo{color:var(--cream);margin-bottom:10px}
+footer .base{grid-column:1/-1;border-top:1px solid #2F4237;padding-top:16px;font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:6;width:58px;height:58px;border-radius:50%;background:#C9B183;color:#14231C;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa .ic{width:30px;height:30px}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#inicio"><img src="img/logo_blanco.png" alt="">PAISAGROUP</a><p>Paisajismo sustentable y riego eficiente con criterio agronómico.</p></div>
+    <div><b>Servicios</b><a href="#servicios">Paisajismo</a><a href="#riego">Riego eficiente</a><a href="#costa">Jardines de costa</a><a href="galeria.html">Galería</a></div>
+    <div><b>Contacto</b><a href="https://wa.me/56974707416">WhatsApp +56 9 7470 7416</a><span>jmoya@paisagroup.cl</span><span style="display:block">Lun–vie 9:00–18:00 · Sáb 9:30–15:00</span></div>
+    <div class="base"><span>© 2026 Paisagroup · Terreno / Diseño / Construcción / Resultados</span><span>Las imágenes marcadas como referenciales no corresponden a obras de Paisagroup</span></div>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/56974707416" aria-label="Escribir por WhatsApp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg></a>
+
+<script>
+{
+const I={leaf:'<path d="M12 21v-8"/><path d="M12 13c-4 0-7-3-7-8 5 0 7 3 7 8z"/><path d="M12 13c4 0 7-3 7-8-5 0-7 3-7 8z"/>',
+drops:'<path d="M7 4c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7z"/><path d="M17 9c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7z"/>',
+sea:'<path d="M2 7c3-2 5 2 8 0s5-2 8 0 4 0 4 0"/><path d="M2 12c3-2 5 2 8 0s5-2 8 0 4 0 4 0"/><path d="M2 17c3-2 5 2 8 0s5-2 8 0 4 0 4 0"/>',
+perg:'<path d="M2 6h20M2 9h20"/><path d="M5 9v12M19 9v12"/><path d="M8 6v3M12 6v3M16 6v3"/>',
+spr:'<path d="M12 21v-6"/><path d="M9 15h6"/><path d="M5 11a9 9 0 0 1 14 0"/><path d="M8 13.5a5 5 0 0 1 8 0"/>',
+grid:'<rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/>',
+timer:'<rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M12 10v2l1.5 1"/>',
+moon:'<path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/>',
+mulch:'<path d="M3 17h18"/><path d="M5 17l2-3 2 3 2-4 2 4 2-3 2 3 2-2"/><path d="M3 21h18"/>',
+wind:'<path d="M3 8h11a3 3 0 1 0-3-3"/><path d="M3 12h16a3 3 0 1 1-3 3"/><path d="M3 16h7"/>',
+tank:'<rect x="6" y="3" width="12" height="18" rx="3"/><path d="M6 12h12"/>',
+pipe:'<path d="M3 9h10a4 4 0 0 1 4 4v8"/><path d="M3 15h7a1 1 0 0 1 1 1v5"/>',
+cap:'<path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',
+users:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c3 0 5 2 5 5"/>',
+pin:'<path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+star:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',
+cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M9 15l2 2 4-4"/>'};
+const svg=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
+const $=id=>document.getElementById(id);
+
+$('trust').innerHTML=[['cap','Ingeniero agrónomo UC en cada proyecto'],['users','Más de 30 clientes confiaron en nosotros'],['cal','3 meses de mantención incluida'],['pin','RM, Coquimbo, Valparaíso y O’Higgins']].map(([i,t])=>`<li>${svg(i)}<span>${t}</span></li>`).join('');
+
+$('svcs').innerHTML=[
+['leaf','Diseño y ejecución de paisajismo','Jardines nuevos o renovados con especies adaptadas al clima y de bajo consumo de agua.','#paisajismo',0],
+['drops','Riego eficiente','Goteo, aspersores de bajo consumo y riego por sectores: entre 40% y 50% menos agua*.','#riego',1],
+['sea','Jardines de costa','Pichilemu y Puertecillo: diseño para el viento, la sal y casas que pasan tiempo solas.','#costa',0],
+['perg','Construcción y recuperación','Quinchos, pérgolas, muros, drenajes e iluminación. Recuperación de jardines dañados por lluvias.','#paisajismo',0]
+].map(([i,t,d,h,hi])=>`<article class="svc${hi?' hi':''}">${svg(i)}<h3>${t}</h3><p>${d}</p><a href="${h}">Ver más →</a></article>`).join('');
+
+$('feat').innerHTML=[
+['drops','Riego por goteo','El agua llega directo a la raíz, sin mojar veredas ni perderse en el aire.'],
+['spr','Aspersores de bajo consumo','Boquillas eficientes para el césped, sin perder el rendimiento del equipo.'],
+['grid','Riego por sectores','Sol, sombra, césped y arbustos se riegan por separado, cada uno con lo justo.'],
+['timer','Programador inteligente','Ajusta tiempos por temporada; con sensor de lluvia, no riega tras un chubasco.'],
+['moon','Riego de madrugada','En días de calor, regar sin sol directo reduce la evaporación.'],
+['mulch','Cubiertas de suelo','Corteza, mulch o gravilla conservan la humedad y protegen las raíces.']
+].map(([i,t,d])=>`<div>${svg(i)}<div><h3>${t}</h3><p>${d}</p></div></div>`).join('');
+
+$('list').innerHTML=[
+['Especies adaptadas','Lavandas, romeros, salvias, gramíneas y nativas de la zona central.'],
+['Césped donde se usa','Prado para jugar o descansar; el resto, cubresuelos y senderos.'],
+['Suelo que absorbe','Materia orgánica y superficies permeables que retienen humedad.'],
+['Pendientes protegidas','Terrazas, raíces que amarran y drenaje para que la tierra no se vaya.']
+].map(([t,d])=>`<div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+$('coast').innerHTML=[
+['wind','Viento y sal del ambiente','Especies que toleran viento y salinidad: <span class="mark">doca, chagual, suspiro de mar (por validar)</span>, romero, lavanda y gramíneas, más barreras vegetales.'],
+['tank','Agua escasa o poca presión','Goteo que funciona con baja presión y, si hace falta, estanque con bomba.'],
+['timer','Casas que pasan tiempo solas','Riego automático con programador y cubiertas de suelo que conservan la humedad entre visitas.'],
+['pipe','Materiales para la costa','Tuberías y accesorios de PVC y polietileno, que no se corroen con la brisa marina.']
+].map(([i,t,d])=>`<div class="c">${svg(i)}<h3>${t}</h3><p>${d}</p></div>`).join('');
+
+$('steps').innerHTML=[
+['Envíanos fotos de tu jardín','Por WhatsApp o correo, con medidas aproximadas si las tienes.'],
+['Informe y cotización preliminar','Revisamos las fotos, te enviamos un informe y agendamos la visita.'],
+['Visita en terreno','1 UF en la RM · 3 UF fuera de la RM. Evaluamos suelo, agua, exposición y plantas.'],
+['Presupuesto final','Con el diseño y las etapas de la obra. El valor de la visita se descuenta si contratas.'],
+['Ejecución','Te avisamos con anticipación cualquier cambio de plazo.'],
+['Mantención incluida','3 meses de cuidado de plantas y riego. Después, puedes continuar por 4 UF/mes <span class="mark">periodicidad por confirmar</span>.']
+].map(([t,d],k)=>`<li><span class="n">${k+1}</span><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
+
+$('why').innerHTML=[
+['cap','Criterio agronómico','Cada proyecto parte por entender el suelo, el agua y el clima del lugar.'],
+['leaf','Plantas que arraigan','Plantas jóvenes y sanas: al año, un jardín frondoso.'],
+['star','Proveedores de primer nivel','Viveros de calidad reconocida y un proveedor de riego especializado en Santiago.'],
+['users','Más de 30 clientes','Familias que confiaron en nosotros por el servicio y el resultado.']
+].map(([i,t,d])=>`<div>${svg(i)}<div><h3>${t}</h3><p>${d}</p></div></div>`).join('');
+
+$('vals').innerHTML=[
+['Visita en terreno · Región Metropolitana','Incluye Colina y San José de Maipo.','1 UF'],
+['Visita en terreno · fuera de la RM','Coquimbo, Valparaíso y O’Higgins. Traslado incluido.','3 UF'],
+['Diseño y ejecución de paisajismo','Según superficie, especies y obras. A cotizar.','Desde 0,5 UF/m²'],
+['Riego eficiente','Goteo y aspersión por sectores con programador. A cotizar.','Desde 0,2 UF/m²'],
+['Mantención de plantas y riego','Los primeros 3 meses después de la obra.','Incluida'],
+['Mantención posterior','Si quieres continuar después de los 3 meses. <span class="mark">Periodicidad por confirmar</span>','4 UF/mes']
+].map(([a,b,c])=>`<tr><td>${a}<small>${b}</small></td><td>${c}</td></tr>`).join('');
+
+$('faqs').innerHTML=[
+['¿Por qué cobran la visita?','La visita cubre el traslado y el diagnóstico en terreno de un ingeniero agrónomo. Si contratas la obra dentro de 30 días, su valor se descuenta del presupuesto.'],
+['¿Puedo aprovechar mi sistema de riego actual?','Muchas veces sí: limpiamos y reutilizamos lo que está en buen estado y cambiamos solo lo necesario para que funcione por sectores.'],
+['¿Atienden fuera de Santiago?','Sí: Coquimbo, Valparaíso y O’Higgins, incluidos Pichilemu y Puertecillo. Primero revisamos tus fotos y te enviamos una cotización preliminar; la visita fuera de la RM cuesta 3 UF con traslado incluido.'],
+['¿Qué incluye la mantención?','Los 3 primeros meses después de la obra cuidamos tus plantas y revisamos el riego. Después puedes continuar por 4 UF/mes <span class="mark">periodicidad por confirmar</span>.'],
+['¿Cuánto demora un proyecto?','Depende de la superficie y de las obras. Junto al presupuesto te entregamos un calendario por etapas, y si el clima mueve alguna fecha te avisamos antes.'],
+['¿Cuánto ahorro de agua puedo esperar?','En nuestra experiencia, entre 40% y 50% frente a un riego tradicional. El ahorro real depende del jardín, las especies y el estado del riego actual.']
+].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+
+const tr=$('track'),items=[...tr.children],dots=$('dots');
+dots.innerHTML=items.map(()=>'<i></i>').join('');
+const step=()=>items[0].getBoundingClientRect().width+14;
+const go=d=>{const end=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4;if(d>0&&end)tr.scrollTo({left:0,behavior:'smooth'});else tr.scrollBy({left:d*step(),behavior:'smooth'})};
+$('prev').addEventListener('click',()=>go(-1));$('next').addEventListener('click',()=>go(1));
+tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+const mark=()=>{const i=Math.round(tr.scrollLeft/step());[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i))};
+tr.addEventListener('scroll',mark,{passive:true});mark();
+const rm=matchMedia('(prefers-reduced-motion: reduce)');let timer=null,hold=false;
+const run=()=>{clearInterval(timer);timer=null;if(!rm.matches)timer=setInterval(()=>{if(!hold&&!document.hidden)go(1)},5000)};
+['pointerenter','focusin'].forEach(x=>tr.addEventListener(x,()=>hold=true));['pointerleave','focusout'].forEach(x=>tr.addEventListener(x,()=>hold=false));
+rm.addEventListener('change',run);run();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
