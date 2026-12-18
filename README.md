@@ -18,3 +18,8 @@ Paisajismo y riego eficiente. Sitio de captación: todo lleva al WhatsApp con un
 
 ## Historial
 - v0.2 (2026-12-18): un solo llamado a WhatsApp, sin formulario; letra chica textual; pendientes marcados en amarillo; `terrazas.jpg` y `pastos.jpg` marcadas como imágenes referenciales.
+
+## Estructura v0.3 (editar en `sitio/`, no en `web/`)
+- `sitio/paginas/*.html`: contenido de cada página (inicio, paisajismo, riego, costa, valores, nosotros, galería).
+- `sitio/construir.py`: agrega cabecera, cierre de contacto y pie comunes, y escribe `web/*.html`. Ejecutar `python3 sitio/construir.py` tras cada cambio.
+- `web/estilo.css`: hoja de estilo compartida.

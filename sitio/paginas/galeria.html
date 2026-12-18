@@ -1,0 +1,51 @@
+<!-- titulo: Proyectos · Paisagroup -->
+<!-- descripcion: Galería de jardines diseñados y construidos por Paisagroup en Chile y en Australia. -->
+<!-- activo: proyectos -->
+
+<section class="portada">
+  <div class="wrap">
+    <p class="miga"><a href="index.html">Inicio</a> / Proyectos</p>
+    <h1>Galería de proyectos</h1>
+    <p class="lead">Jardines diseñados y construidos por Paisagroup en Chile y en Australia.</p>
+    <div class="filtros" role="group" aria-label="Filtrar por país">
+      <button type="button" data-f="all" aria-pressed="true">Todos</button>
+      <button type="button" data-f="cl" aria-pressed="false">Chile</button>
+      <button type="button" data-f="au" aria-pressed="false">Australia</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="chile" data-c="cl">
+  <div class="wrap">
+    <div class="pais"><h2>Chile</h2><span>Santiago, la costa y regiones</span></div>
+    <div class="grilla">
+      <figure><img src="img/fuente.jpg" alt="Jardín con pileta y prado"><figcaption><b>Jardín con pileta</b><small>Prado y arbustos alrededor de una pileta</small></figcaption></figure>
+      <figure><img src="img/sendero.jpg" alt="Sendero de piedra entre helechos"><figcaption><b>Sendero de piedra</b><small>Paso de piedras entre helechos y sombra</small></figcaption></figure>
+      <figure><img src="img/jardin.jpg" alt="Jardín con arbustos y vista a la cordillera"><figcaption><b>Jardín con vista</b><small>Arbustos y flores en terraza abierta</small></figcaption></figure>
+      <figure><img src="img/terraza_madera.jpg" alt="Terraza de madera con piso de losetas"><figcaption><b>Terraza y losetas</b><small>Espacio de estar integrado al jardín</small></figcaption></figure>
+      <figure><img src="img/terrazas.jpg" alt="Imagen referencial: terrazas con lavandas y gramíneas"><figcaption><b>Terrazas con lavandas y gramíneas</b><small>Imagen referencial, no corresponde a una obra de Paisagroup</small></figcaption></figure>
+      <figure><img src="img/pastos.jpg" alt="Imagen referencial: gramíneas ornamentales y lavandas"><figcaption><b>Gramíneas y lavandas</b><small>Imagen referencial, no corresponde a una obra de Paisagroup</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="australia" data-c="au">
+  <div class="wrap">
+    <div class="pais"><h2>Australia</h2><span>Proyectos en Australia</span></div>
+    <div class="grilla">
+      <figure><div class="hueco">Foto de proyecto en Australia</div><figcaption><b>Nombre del proyecto</b><small>Ciudad · tipo de trabajo</small></figcaption></figure>
+      <figure><div class="hueco">Foto de proyecto en Australia</div><figcaption><b>Nombre del proyecto</b><small>Ciudad · tipo de trabajo</small></figcaption></figure>
+      <figure><div class="hueco">Foto de proyecto en Australia</div><figcaption><b>Nombre del proyecto</b><small>Ciudad · tipo de trabajo</small></figcaption></figure>
+    </div>
+    <p class="nota" style="margin-top:14px">Espacios por completar con fotos reales de los proyectos en Australia.</p>
+  </div>
+</section>
+
+<script>
+{
+const bs=[...document.querySelectorAll('.filtros button')];
+const set=f=>{bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));document.querySelectorAll('[data-c]').forEach(s=>{s.hidden=!(f==='all'||s.dataset.c===f)})};
+bs.forEach(b=>b.addEventListener('click',()=>{set(b.dataset.f);try{history.replaceState(null,'','#'+(b.dataset.f==='cl'?'chile':b.dataset.f==='au'?'australia':''))}catch(e){}}));
+if(location.hash==='#chile')set('cl');else if(location.hash==='#australia')set('au');
+}
+</script>
