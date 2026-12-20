@@ -17,6 +17,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 FUENTE = RAIZ / "sitio" / "paginas"
 SALIDA = RAIZ / "web"
 
+DOMINIO = "https://paisagroup.cl"
 WA = "https://wa.me/56974707416"
 CTA = "Envía fotos de tu jardín por WhatsApp"
 ICONO_WA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>'
@@ -93,6 +94,7 @@ def armar(ruta):
     activo = meta(fuente, "activo")
     cuerpo = re.sub(r"^\s*(<!--\s*\w+:.*?-->\s*)+", "", fuente).strip()
     cuerpo = cuerpo.replace("{{CTA}}", boton()).replace("{{WA}}", WA)
+    url = DOMINIO + "/" + ("" if ruta.name == "index.html" else ruta.name)
     cierre = "" if meta(fuente, "cierre") == "no" else CIERRE
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -101,9 +103,15 @@ def armar(ruta):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{titulo}</title>
 <meta name="description" content="{descripcion}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Paisagroup">
+<meta property="og:url" content="{url}">
 <meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{descripcion}">
-<meta property="og:image" content="img/obras/prado-terraza-640.jpg">
+<meta property="og:image" content="{DOMINIO}/img/obras/prado-terraza.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo_blanco.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -124,9 +132,20 @@ def armar(ruta):
 
 
 def main():
-    for ruta in sorted(FUENTE.glob("*.html")):
+    rutas = sorted(FUENTE.glob("*.html"))
+    for ruta in rutas:
         (SALIDA / ruta.name).write_text(armar(ruta), encoding="utf-8")
         print("web/" + ruta.name)
+    urls = "".join(
+        f"  <url><loc>{DOMINIO}/{'' if r.name == 'index.html' else r.name}</loc></url>\n" for r in rutas
+    )
+    (SALIDA / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n",
+        encoding="utf-8",
+    )
+    (SALIDA / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMINIO}/sitemap.xml\n", encoding="utf-8")
+    print("web/sitemap.xml\nweb/robots.txt")
 
 
 if __name__ == "__main__":
