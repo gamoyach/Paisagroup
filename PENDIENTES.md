@@ -12,4 +12,7 @@ No inventar: mientras no estén confirmados, se muestran como placeholder resalt
 - [ ] Confirmar 3 imágenes recibidas que no se publicaron porque parecen render o catálogo: jardín de gravilla con escalones de madera y vista a cerros, patio con gramíneas y agave (aspecto de render 3D), sendero de lavandas con olivos. ¿Obra propia, proyecto en Australia o referencia?
 - [ ] Fotos de proyectos en Australia para la galería.
 - [ ] Foto de Javier Moya para la sección Nosotros.
-- [ ] Cambiar los servidores de nombre en NIC Chile a Vercel, después de resolver lo anterior.
+- [x] Servidores de nombre en NIC Chile cambiados a `ns1/ns2.vercel-dns.com` (17-12-2026); Vercel los verificó el 20-12-2026.
+- [ ] Confirmar que `paisagroup.cl` responde (al 20-12-2026 23:40 UTC los DNS de Vercel aún rechazaban consultas).
+- [ ] Decidir si la sección Australia de la galería se publica con espacios vacíos o se oculta hasta tener fotos.
+- [ ] Favicon: el logo es blanco y casi no se ve en pestañas claras; falta una versión oscura o cuadrada.
