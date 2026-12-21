@@ -7,7 +7,7 @@ Paisajismo y riego eficiente. Sitio de captación: todo lleva al WhatsApp con un
 | `web/` | Sitio estático: `index.html`, `galeria.html` e `img/`. Es la raíz del proyecto `paisagroup` en Vercel. |
 
 - Dominio: `paisagroup.cl` (titular Javier Moya Chelén, NIC Chile). `www.paisagroup.cl` redirige a `paisagroup.cl`.
-- Vercel: proyecto `paisagroup`; producción se despliega desde la rama `claude/sitio-v0.2`. Servidores de nombre en NIC Chile ya apuntan a `ns1.vercel-dns.com` y `ns2.vercel-dns.com`.
+- Vercel: proyecto `paisagroup`; producción se despliega sola desde la rama `claude/sitio-v0.2` (repositorio `gamoyach/Paisagroup` conectado el 21-12-2026, Root Directory `web`). Dirección pública mientras el dominio no responda: https://paisagroup.vercel.app Servidores de nombre en NIC Chile ya apuntan a `ns1.vercel-dns.com` y `ns2.vercel-dns.com`.
 - Contacto: Javier Moya, Ingeniero Agrónomo UC · WhatsApp +56 9 7470 7416 · jmoya@paisagroup.cl.
 
 ## Reglas de trabajo
