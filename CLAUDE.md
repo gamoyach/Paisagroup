@@ -16,3 +16,7 @@ Sitio de captación de Paisagroup (paisajismo y riego eficiente, Javier Moya Che
 
 ## Para otros clientes
 Ver `docs/guia-sitio-cliente-vercel.md`: pasos y errores a evitar (proyecto sin repo conectado, protección en vercel.app, zona DNS sin activar).
+
+## Skills de diseño (`.claude/skills/`)
+`paisagroup-taste` (paleta y criterio propios; no mezclar con JustIA), `impeccable-ui`, `emil-movimiento`, `scroll-craft` y `playwright-revisar`.
+Revisión: `node .claude/skills/playwright-revisar/scripts/servir.js 8090 web &` y `node .claude/skills/playwright-revisar/scripts/revisar.js http://localhost:8090 <carpeta>`.
